@@ -1,0 +1,16 @@
+Model,MAE (menit),RMSE (menit),R2,row_type,Feature,Importance
+Linear Regression,4.769,6.0,0.5926,metric,,
+Random Forest (n=200),3.095,3.906,0.8273,metric,,
+,,,,feature_importance,Delivery_person_Ratings,0.21805694872068346
+,,,,feature_importance,Weather_conditions,0.17401026506240974
+,,,,feature_importance,Road_traffic_density,0.14360137915146523
+,,,,feature_importance,multiple_deliveries,0.1299778388260976
+,,,,feature_importance,distance_km,0.12420037336594202
+,,,,feature_importance,Delivery_person_Age,0.09270465934644662
+,,,,feature_importance,Vehicle_condition,0.07386888392075508
+,,,,feature_importance,Festival,0.011181721329907912
+,,,,feature_importance,order_hour,0.008377276526624325
+,,,,feature_importance,City,0.007945478986979143
+,,,,feature_importance,Type_of_order,0.007877542018658631
+,,,,feature_importance,prep_time_min,0.0048958768086649306
+,,,,feature_importance,Type_of_vehicle,0.0033017559353651703
