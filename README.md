@@ -6,8 +6,8 @@ Analisis mengikuti kerangka kerja **CRISP-DM** untuk memahami faktor operasional
 
 ## Tautan Proyek
 
-- **Repository GitHub:** `<isi link GitHub>`
-- **Live Dashboard (Streamlit):** `<isi link Streamlit>`
+- **Repository GitHub:** `https://github.com/kaita937/ML_Zomato_Delivery_EDA.git`
+- **Live Dashboard (Streamlit):** `https://zomato-delivery-eda-zaki.streamlit.app/`
 - **Dataset:** [Zomato Delivery Operations Analytics Dataset (Kaggle)](https://www.kaggle.com/datasets/saurabhbadole/zomato-delivery-operations-analytics-dataset)
 
 ## Struktur Folder
